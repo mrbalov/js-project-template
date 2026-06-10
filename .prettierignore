@@ -1,0 +1,9 @@
+dist/
+build/
+coverage/
+node_modules/
+.git/
+package.json
+package-lock.json
+bun.lock
+*.md
